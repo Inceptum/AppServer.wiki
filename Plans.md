@@ -1,0 +1,15 @@
+### Cluster
+* Raft based cluster (configuration, instances management)
+* Gossip based instance state (started/stopped) sharing
+
+### Configuration
+* Store as git repository (depends on raft clustering)
+* Live configs (some way to be notified on configuration change for hosted application components would be definitely useful)
+
+### Management UI
+* Extract manageent ui to hosted application
+* Manage all nodes (depends on raft clustering)
+* Refactor SPA (usability is week... some better layout,  may be migrate to other js frameworks)
+
+### Packaging 
+* Support [Packet](https://fsprojects.github.io/Paket/) as application/dependencies source
