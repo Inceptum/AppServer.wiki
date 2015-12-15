@@ -9,7 +9,7 @@
 ### Management UI
 * Extract manageent ui to hosted application
 * Manage all nodes (depends on raft clustering)
-* Refactor SPA (usability is week... some better layout,  may be migrate to other js frameworks)
+* Refactor SPA. Usability is week... some better layout ( e.g. https://almsaeedstudio.com/ ),  may be migrate to other js frameworks)
 * Authentication (Both for UI and API)
 
 ### Packaging 
