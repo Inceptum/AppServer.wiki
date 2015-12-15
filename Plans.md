@@ -10,6 +10,7 @@
 * Extract manageent ui to hosted application
 * Manage all nodes (depends on raft clustering)
 * Refactor SPA (usability is week... some better layout,  may be migrate to other js frameworks)
+* Authentication (Both for UI and API)
 
 ### Packaging 
 * Support [Packet](https://fsprojects.github.io/Paket/) as application/dependencies source
