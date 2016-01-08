@@ -9,7 +9,7 @@
 ### Management UI
 * Extract manageent ui to hosted application
 * Manage all nodes (depends on raft clustering)
-* Refactor SPA. Usability is weak... some better layout ( e.g. https://almsaeedstudio.com/  http://dizyne.net/free-bootstrap-admin-templates/ http://devoops.me/themes/devoops2/ http://stackoverflow.com/questions/20301864/open-source-admin-theme-for-twitter-bootstrap),  may be migrate to other js frameworks)
+* Refactor SPA. Usability is weak... some better layout ( https://almsaeedstudio.com/  other options: http://dizyne.net/free-bootstrap-admin-templates/ http://devoops.me/themes/devoops2/ http://stackoverflow.com/questions/20301864/open-source-admin-theme-for-twitter-bootstrap),  may be migrate to other js frameworks)
 * Authentication (Both for UI and API)
 * Instance peroformance monitoring (cpu, memory, I/O)
 
